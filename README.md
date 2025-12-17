@@ -1,6 +1,6 @@
 # Git-study
 
 
-this is a line
+this is aaaaaaa line
 
 this is a another line
